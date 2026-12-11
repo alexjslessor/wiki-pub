@@ -1,0 +1,300 @@
+{
+    "python.terminal.useEnvFile": true,
+    "python.defaultInterpreterPath": "/home/hauwei/.virtualenvs/wiki-env/bin/python",
+    "python.diagnostics.sourceMapsEnabled": true,
+    "python.createEnvironment.trigger": "off",
+    // "python.linting.mypyEnabled": true,
+    // Terminal hints/suggestions
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.shellIntegration.enabled": true,
+    "terminal.integrated.suggest.enabled": true,
+    "terminal.integrated.suggest.quickSuggestions": true,
+    "terminal.integrated.suggest.inlineSuggestion": "alwaysOnTop",
+    "terminal.integrated.suggest.suggestOnTriggerCharacters": true,
+    "terminal.integrated.suggest.showStatusBar": true,
+    "workbench.colorTheme": "Monokai",
+    "workbench.iconTheme": "file-icons",
+    "editor.minimap.enabled": false,
+    "editor.detectIndentation": true,
+    "files.insertFinalNewline": false,
+    "files.associations": {
+        ".base": "properties",
+        ".prod": "properties",
+        ".dev": "properties",
+        "test": "shellscript",
+        ".test": "properties",
+        "deploy": "shellscript",
+        "env": "shellscript",
+        "docker_build_run": "shellscript",
+        "create_cloud_build_trigger": "shellscript",
+        "install_reqs": "shellscript",
+        "cloud_build_pytest": "shellscript",
+        "create_new_cloud_build_trigger": "shellscript",
+        "terra_deploy": "shellscript",
+        "build": "shellscript",
+        "Dockerfile-dev": "dockerfile"
+    },
+    "search.exclude": {
+        "**/*.log": true,
+        "**/.git/*": true,
+        "**/.git": true,
+        "**/z_notes/*": true,
+        "**/notes/*": true,
+        "**/readme/*": true,
+        "**/.terraform/*": true,
+        "package.json": true,
+        "package-lock.json": true,
+        "**/node_modules": true,
+        "**/dist": true,
+        "**/build": true,
+        "**/.venv": true,
+        "**/venv": true,
+        "**/bmo-2": true,
+        "**/.pytest_cache": true,
+        "**/.mypy_cache": true,
+        "**/.next": true,
+        "**/.turbo": true,
+        "**/.cache": true,
+        "**/coverage": true,
+        "**/tmp": true,
+        "**/data": true,
+        "**/logs": true
+    },
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.autoIndent": "none",
+        "editor.formatOnType": true,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true,
+        "diffEditor.ignoreTrimWhitespace": false
+    },
+    "[handlebars]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.defaultFormatter": "openai.chatgpt"
+    },
+    "[vue]": {
+        "editor.indentSize": 1,
+        "editor.insertSpaces": true,
+        "editor.defaultFormatter": "octref.vetur",
+        "editor.detectIndentation": false
+    },
+    "[shellscript]": {
+        "editor.tabSize": 1,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false
+    },
+    "[javascript]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.detectIndentation": false
+    },
+    "[typescript]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.detectIndentation": false
+    },
+    "[javascriptreact]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.detectIndentation": false,
+    },
+    "[terraform]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true
+    },
+    "[scss]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true
+    },
+    "explorer.sortOrder": "type",
+    "jupyter.disableJupyterAutoStart": true,
+    "jupyter.experiments.enabled": false,
+    // Deprecated by Python extension; keep formatter via [python].editor.defaultFormatter
+    "files.exclude": {
+        "**/.git": false,
+        "**/.trunk/*actions/": true,
+        "**/.trunk/*logs/": true,
+        "**/.trunk/*notifications/": true,
+        "**/.trunk/*out/": true,
+        "**/.trunk/*plugins/": true
+    },
+    "diffEditor.ignoreTrimWhitespace": false,
+    "plantuml.commandArgs": [
+        "-DPLANTUML_LIMIT_SIZE=8192"
+    ],
+    "mypy.configFile": "./setup.cfg",
+    "mypy.debugLogging": true,
+    "mypy.runUsingActiveInterpreter": true,
+    "mypy.dmypyExecutable": "/home/hauwei/.virtualenvs/comoil-env-312/bin/dmypy",
+    "mypy.targets": [
+        "./backend",
+        // "./app"
+        // "./osint_tools",
+        // "./fastapi_tools"
+    ],
+    "plantuml.render": "PlantUMLServer",
+    "plantuml.server": "https://www.plantuml.com/plantuml",
+    "plantuml.exportIncludeFolderHeirarchy": false,
+    // "plantuml.server": "http://localhost:8080"
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "debug",
+                "settings": {
+                    "foreground": "#8e8e8e"
+                }
+            },
+            {
+                "scope": "INFO",
+                "settings": {
+                    "foreground": "#0000FF"
+                }
+            },
+            {
+                "scope": "warning",
+                "settings": {
+                    "foreground": "#FFFF00"
+                }
+            },
+            {
+                "scope": "error",
+                "settings": {
+                    "foreground": "#FF0000"
+                }
+            }
+        ]
+    },
+    "files.watcherExclude": {
+        "**/.trunk/*actions/": true,
+        "**/.trunk/*logs/": true,
+        "**/.trunk/*notifications/": true,
+        "**/.trunk/*out/": true,
+        "**/.trunk/*plugins/": true,
+        "**/node_modules/**": true,
+        "**/.git/**": true,
+        "**/.venv/**": true
+    },
+    "editor.unicodeHighlight.invisibleCharacters": false,
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "markdown-pdf.displayHeaderFooter": false,
+    "markdown-pdf.margin.left": "0.1mm",
+    "markdown-pdf.margin.right": "0.1mm",
+    "mypy-type-checker.importStrategy": "fromEnvironment",
+    "eslint.validate": [
+        "javascript",
+        "javascriptreact",
+        "vue"
+    ],
+    "workbench.editor.enablePreview": false,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.epub": "cweijan.epubViewer",
+        "file:/**/*.md": "default"
+    },
+    "markdown-pdf.highlightStyle": "monokai.css",
+    "markdown-pdf.margin.top": "1.5mm",
+    "[yaml]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.autoIndent": "keep",
+        "diffEditor.ignoreTrimWhitespace": false,
+        "editor.defaultColorDecorators": "never",
+        "editor.quickSuggestions": {
+            "other": true,
+            "comments": false,
+            "strings": true
+        },
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "black-formatter.interpreter": [
+        "/home/hauwei/.pyenv/versions/3.10.12/envs/aider-env-310/bin/python"
+    ],
+    "aider.workingDirectory": "${workspaceFolder}",
+    "aider.commandLine": "/home/hauwei/.pyenv/versions/3.10.12/envs/aider-env-310/bin/python -m aider",
+    "docker.extension.enableComposeLanguageServer": false,
+    "git.openRepositoryInParentFolders": "never",
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "amazonQ.suppressPrompts": {
+        "amazonQChatDisclaimer": true,
+        "amazonQChatPairProgramming": true,
+        "amazonQSessionConfigurationMessage": true,
+        "amazonQSelectDeveloperProfile": true,
+        "codeWhispererConnectionExpired": true,
+        "createCredentialsProfile": false,
+        "codeWhispererNewWelcomeMessage": false,
+        "amazonQWelcomePage": false,
+        "minIdeVersion": false,
+        "ssoCacheError": false,
+        "amazonQLspManifestMessage": false,
+        "amazonQWorkspaceLspManifestMessage": false
+    },
+    "amazonQ.workspaceIndexIgnoreFilePatterns": [
+        ".mypy_cache",
+        "**/__pycache__/**",
+        "**/.mypy_cache/**",
+        "**/.pytest_cache/**",
+        "**/.storybook/**",
+        "**/.ipynb_checkpoints/**",
+        "**/coverage_html/**",
+        "**/.coverage/**",
+        "**/notes/**",
+        "**/z_notes/**",
+        "**/.git/**",
+        "**/node_modules/**"
+    ],
+    "amazonQ.workspaceIndexUseGPU": true,
+    "amazonQ.workspaceIndexMaxFileSize": 10000,
+    "amazonQ.workspaceIndex": true,
+    "amazonQ.shareContentWithAWS": false,
+    "aws.telemetry": false,
+    "chat.mcp.autostart": "never",
+    "chat.mcp.assisted.nuget.enabled": true,
+    "chat.mcp.serverSampling": {},
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "windsurf": true,
+        "cursor-global": true,
+        "cursor-workspace": true
+    },
+    "mdb.mcp.server": "prompt",
+    "amazonQ.workspaceIndexMaxSize": 4096,
+    "amazonQ.workspaceIndexWorkerThreads": 14,
+    "[dockercompose]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.autoIndent": "advanced",
+        "editor.quickSuggestions": {
+            "other": true,
+            "comments": false,
+            "strings": true
+        },
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "aws.cloudformation.telemetry.enabled": false,
+    "terminal.integrated.suggest.providers": {
+        "lsp": true
+    },
+    "outline.collapseItems": "alwaysCollapse",
+    "chat.viewSessions.orientation": "stacked",
+    "python.analysis.typeCheckingMode": "standard",
+    "explorer.autoRevealExclude": {
+        "**/venv": true
+    },
+    "yaml.disableSchemaDetection": [
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml"
+    ],
+    "editor.largeFileOptimizations": false,
+    "extensions.ignoreRecommendations": true,
+    "chat.mcp.gallery.enabled": true,
+    "agents.voice.enabled": true,
+    "agents.voice.showTranscript": true
+}
